@@ -42,7 +42,16 @@ document.addEventListener('click', (event) => {
 
 let lastScrollY = window.scrollY;
 window.addEventListener('scroll', () => {
-  if (Math.abs(window.scrollY - lastScrollY) > 8) closeMenu();
+  const scrolledEnough = Math.abs(window.scrollY - lastScrollY) > 8;
+  const servicesIsOpen = serviceDropdown && serviceDropdown.classList.contains('open');
+  const isMobileMenu = window.matchMedia('(max-width: 768px)').matches;
+
+  // On mobile, keep the menu open while the Services dropdown is open.
+  // This lets users scroll through the service image cards without the menu closing.
+  if (scrolledEnough && !(isMobileMenu && servicesIsOpen)) {
+    closeMenu();
+  }
+
   lastScrollY = window.scrollY;
 }, { passive: true });
 
