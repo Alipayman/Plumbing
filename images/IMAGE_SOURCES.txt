@@ -1,0 +1,29 @@
+Image paths are now local.
+
+Note: The ChatGPT container could not resolve images.unsplash.com, so the ZIP includes local placeholder JPGs with the correct filenames.
+To use the original Unsplash photos locally, download each original URL below manually and save over the matching file name.
+
+Original source URLs used before conversion:
+images/blocked-drains.jpg <- https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=320&q=80
+images/blocked-drains.jpg <- https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=80
+images/emergency-plumbing.jpg <- https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=320&q=80
+images/emergency-plumbing.jpg <- https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80
+images/hot-water-systems.jpg <- https://images.unsplash.com/photo-1585128792020-803d29415281?auto=format&fit=crop&w=320&q=80
+images/hot-water-systems.jpg <- https://images.unsplash.com/photo-1585128792020-803d29415281?auto=format&fit=crop&w=700&q=80
+images/leaking-pipes.jpg <- https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=320&q=80
+images/leaking-pipes.jpg <- https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=80
+images/water-filters.jpg <- https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=320&q=80
+images/water-filters.jpg <- https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80
+images/gas-plumbing.jpg <- https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=320&q=80
+images/gas-plumbing.jpg <- https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=80
+images/plumber-under-sink.jpg <- https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=900&q=80
+images/shower-repairs.jpg <- https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80
+images/toilet-repairs.jpg <- https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=700&q=80
+images/owner-placeholder.jpg <- https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80
+images/gallery-plumbing-work.jpg <- https://images.unsplash.com/photo-1581579185169-0bc5b97a162e?auto=format&fit=crop&w=700&q=80
+images/gallery-bathroom-renovation.jpg <- https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80
+images/gallery-home-plumbing.jpg <- https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80
+images/gallery-bathroom-sink.jpg <- https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=700&q=80
+images/gallery-kitchen-sink.jpg <- https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=700&q=80
+images/gallery-modern-bathroom.jpg <- https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=700&q=80
+images/hero-plumbing.jpg <- https://images.unsplash.com/photo-1590247813693-5541d1c609fd?auto=format&fit=crop&w=1800&q=80
